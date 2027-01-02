@@ -52,4 +52,4 @@ The test of regularity comes from [MOEA/D-UR](https://github.com/fariaslrc/MOEA-
 
 ## License
 
-The source files carry the PlatEMO notice: free for research purposes, with acknowledgment of PlatEMO and a reference to Tian et al., "PlatEMO: A MATLAB Platform for Evolutionary Multi-Objective Optimization", *IEEE Computational Intelligence Magazine*, 12(4), 73-87, 2017.
+All source files contain code derived from PlatEMO and keep [its terms](LICENSE): free use for research purposes, with acknowledgment of PlatEMO and a reference to Tian et al., "PlatEMO: A MATLAB Platform for Evolutionary Multi-Objective Optimization", *IEEE Computational Intelligence Magazine*, 12(4), 73-87, 2017.
